@@ -1,0 +1,55 @@
+candidate_name: Khanh
+
+search:
+  transaction_type: "rent"   # rent | buy
+  city: "Ho Chi Minh City"
+  neighborhoods_preferred:
+    - "Bình Thạnh"
+  neighborhoods_avoid: []
+
+  # Rent settings
+  budget_min: 3000000
+  budget_max: 4500000
+  currency: "VND"
+  furnished: "no preference"
+  move_in_date: "2026-05-01"
+
+  # Buy settings (fill in if transaction_type: buy)
+  budget_buy_max: 0           # total purchase price ceiling
+  # e.g. budget_buy_max: 2000000000  # 2 tỷ VND
+
+  # Radius filter (optional)
+  center_address: ""          # e.g. "123 Nguyễn Hữu Cảnh, Bình Thạnh, HCMC"
+  radius_km: 0                # 0 = disabled; e.g. 3 = within 3km of center_address
+
+  bedrooms: 1
+  min_sqft: 0
+
+requirements:
+  must_haves:
+    - "balcony"
+  deal_breakers:
+    - "no air conditioner"
+  pets:
+    has_pets: false
+    type: ""
+    size: ""
+
+commute:
+  destinations: []
+  remote_work: false
+  needs_dedicated_office: false
+
+lifestyle:
+  noise_sensitivity: "medium"
+  outdoor_space: "required"
+  amenities_important: []
+
+utilities:
+  expect_included: false
+  budget_includes_utilities: true
+
+negotiation:
+  lease_flexibility: "12 months preferred"
+  strengths: []
+  target_discount_pct: 5
