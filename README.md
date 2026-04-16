@@ -27,7 +27,7 @@ AI-powered property search pipeline built on Claude Code — evaluate rentals or
 | `/apartment-hunt scan` | Search platforms for new listings matching your profile |
 | `/apartment-hunt pipeline` | Batch-evaluate all pending URLs from `data/pipeline.md` |
 
-**Tip:** Drop multiple URLs into `data/pipeline.md`, then run `/apartment-hunt pipeline` to evaluate them all at once and get a ranked summary.
+**Tip:** Drop multiple URLs into `data/pipeline.md`, then run `/apartment-hunt pipeline` to evaluate them all at once and get a ranked summary. For surfing, use `/apartment-hunt scan`
 
 ---
 
